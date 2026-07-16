@@ -1,6 +1,6 @@
 # Tiny Truncate
 
-A tiny function for truncating a string which may containg ANSI escapes, with automatic terminal width detection.
+A tiny function for truncating a string which may contain ANSI escapes, with automatic terminal width detection.
 
 ## Install
 
